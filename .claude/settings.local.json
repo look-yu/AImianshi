@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mysql *)",
+      "Bash(python -c \"from app.db.session import engine; from sqlalchemy import text; with engine.connect\\(\\) as conn: print\\('数据库连接成功:', conn.execute\\(text\\('SELECT DATABASE\\(\\)'\\)\\).scalar\\(\\)\\)\\)\")",
+      "Bash(python -c \"from app.db.session import engine; print\\('engine created:', engine.url\\)\")"
+    ]
+  }
+}
